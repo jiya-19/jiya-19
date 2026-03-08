@@ -62,6 +62,7 @@ I'm a Computer Science student from Ahmedabad, specialising in **Artificial Inte
 | 🎬 [Movie Recommendation System](https://github.com/jiya-19/Movie-Recommendation-System) | A content-based movie recommender built from scratch in C++ using one-hot encoding and cosine similarity — no external ML libraries. | C++ · Algorithms · ML Concepts |
 | 💬 [Socket Chat Application](https://github.com/jiya-19/Socket-Chat-Application-Multi-Client-Chat-System-in-C) | A multi-client real-time chat system built in C using socket programming, supporting concurrent connections via multithreading. | C · Sockets · Multithreading |
 | 🧠 [Truth Table Generator](https://github.com/jiya-19/Truth-Table-Generator) | A cross-platform web and mobile app for analysing logical expressions and generating truth tables instantly. | CSS · Logic |
+| 🖐️ [AI Gesture Mouse Controller](https://github.com/jiya-19/AI-Gesture-Mouse-Controller)| An AI-powered desktop automation system that allows users to control their computer using hand gestures and voice commands. | OpenCV · MediaPipe · AI · Human-Computer Interaction |
 
 ---
 
